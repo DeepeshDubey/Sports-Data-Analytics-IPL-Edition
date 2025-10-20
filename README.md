@@ -1,5 +1,9 @@
 # 🏏 IPL Data Analysis Project
 
+
+<img width="1085" height="613" alt="image" src="https://github.com/user-attachments/assets/b329ce1f-1abd-49d1-af65-f339ada65641" />
+
+
 ## 📖 Overview
 This project focuses on analyzing **Indian Premier League (IPL)** data to uncover player and team performance insights.  
 Using **Databricks** for ETL processing, the project covers the entire data journey — from ingestion to transformation and KPI generation — to support business decision-making.
